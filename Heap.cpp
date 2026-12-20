@@ -51,6 +51,7 @@ void OrderHeap::repairAt(int index) {
     if (index < 0 || index >= static_cast<int>(heap.size())) return;
     if (index > 0 && higherPriority(heap[index], heap[(index - 1) / 2])) heapifyUp(index);
     else heapifyDown(index);
+    
 }
 
 bool OrderHeap::insert(const Order& order) {
