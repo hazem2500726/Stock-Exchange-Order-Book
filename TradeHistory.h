@@ -14,5 +14,5 @@ public:
     double calculateVWAP() const;
     long long getTotalVolume() const;
     int getTradeCount() const { return static_cast<int>(trades.size()); }
-    const std::vector<Trade>& getTrades() const { return trades; }   // NEW (used by the GUI)
+    const std::vector<Trade>& getTrades() const { return trades; }  
 };
