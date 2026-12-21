@@ -3,8 +3,7 @@
 #include <cstddef>
 #include <vector>
 
-// Custom hash table using separate chaining. It stores an order's side and
-// current index in the corresponding heap.
+
 class HashMap {
 private:
     struct Node {
